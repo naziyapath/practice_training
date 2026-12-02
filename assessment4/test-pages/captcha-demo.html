@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CAPTCHA Practice</title>
+</head>
+<body>
+
+<h2>Text CAPTCHA Verification</h2>
+
+<p id="captchaText">K7P9X</p>
+
+<input type="text" id="captchaInput"
+       placeholder="Enter CAPTCHA">
+
+<button id="submitBtn" onclick="verifyCaptcha()">
+    Submit
+</button>
+
+<p id="result"></p>
+
+<script>
+    function verifyCaptcha() {
+        let captcha = document.getElementById("captchaText").innerText;
+        let entered = document.getElementById("captchaInput").value;
+
+        if (entered === captcha) {
+            document.getElementById("result").innerText =
+                "CAPTCHA Verified Successfully!";
+        } else {
+            document.getElementById("result").innerText =
+                "Invalid CAPTCHA!";
+        }
+    }
+</script>
+
+</body>
+</html>
